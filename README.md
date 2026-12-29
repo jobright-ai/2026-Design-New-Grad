@@ -57,11 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[MPR Orthopedics](https://m-p-r.com/)** | **[CAD Designer](https://jobright.ai/jobs/info/6b33fcfb29124bfbce9bc26b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Eagan, MN, United States | On Site | Dec 29 |
+| **[Best Buy](https://www.bestbuy.com/)** | **[Visual Merchandising Specialist](https://jobright.ai/jobs/info/6b33fc55cf95b79b8de6482f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Farmers Branch, TX, United States | On Site | Dec 29 |
+| **[OLIPOP PBC](https://www.drinkolipop.com)** | **[Associate Designer](https://jobright.ai/jobs/info/6b20ca080f54700d3389045d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | East Coast, United States | Remote | Dec 29 |
+| **[Slack](http://www.slack.com)** | **[Associate Product Designer, Slack (Early Career)](https://jobright.ai/jobs/info/6b33f9f929124bfbce9bc0ec?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Francisco, CA, United States | On Site | Dec 29 |
+| **[Floor & Decor](https://www.flooranddecor.com/)** | **[Designer](https://jobright.ai/jobs/info/6b21cc2a7f1a1669054d3655?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Utica, MI, United States | On Site | Dec 29 |
 | **[Serena & Lily](http://www.serenaandlily.com)** | **[DESIGN ADVISOR](https://jobright.ai/jobs/info/6a54322bc8eb0843027af176?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Palo Alto, CA, United States | On Site | Dec 29 |
 | **[National Life Group](https://www.nationallife.com)** | **[Associate Illustration Systems Analyst / Analyst](https://jobright.ai/jobs/info/6b33d4078a2fac6e2201b534?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Addison, TX, United States | Hybrid | Dec 29 |
 | **[Tapestry](http://www.tapestry.com/)** | **[Design Apprentice, 3D Global Visual Experience](https://jobright.ai/jobs/info/6afb2b1f5305ed998d91a7d1?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 29 |
-| **[Best Buy](https://www.bestbuy.com/)** | **[Visual Merchandising Specialist](https://jobright.ai/jobs/info/6b28c4aa095adb918528e6ec?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Independence, MO, United States | On Site | Dec 29 |
-| ↳ | **[Visual Merchandising Specialist](https://jobright.ai/jobs/info/6b0f0d4cb92357529f9204e5?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Peachtree City, GA, United States | On Site | Dec 29 |
+| **[Best Buy](https://www.bestbuy.com/)** | **[Visual Merchandising Specialist](https://jobright.ai/jobs/info/6b0f0d4cb92357529f9204e5?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Peachtree City, GA, United States | On Site | Dec 29 |
+| ↳ | **[Visual Merchandising Specialist](https://jobright.ai/jobs/info/6b28c4aa095adb918528e6ec?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Independence, MO, United States | On Site | Dec 29 |
 | **[leManoosh](https://lemanoosh.com)** | **[Apprentice Sportstyle Footwear Design](https://jobright.ai/jobs/info/6b33b5cf8c97ce6de297613d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Somerville, MA, United States | On Site | Dec 29 |
 | **[Thornton Tomasetti](http://www.thorntontomasetti.com)** | **[Architectural Designer](https://jobright.ai/jobs/info/6adf71fb9a8c91d5c358557d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Los Angeles, CA, United States | On Site | Dec 29 |
 | **[AlphaGraphics](https://www.alphagraphics.com/)** | **[Graphic Designer / Print Production Specialist](https://jobright.ai/jobs/info/6b32c5f676ff64cd1eb51d52?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Mokena, IL, United States | On Site | Dec 29 |
@@ -134,7 +139,7 @@ For a complete list, click the following sortable link below:
 | **[Petite Plume](https://www.petite-plume.com/)** | **[Assistant Technical Designer](https://jobright.ai/jobs/info/6b167b75a0ce988b34cf5768?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New York, NY, United States | On Site | Dec 25 |
 | **[Farnsworth Group, Inc.](http://f-w.com)** | **[Architectural Associate - Entry Level](https://jobright.ai/jobs/info/6b12cb557a4d7d5d6e919008?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Champaign, IL, United States | On Site | Dec 25 |
 | **[Dreamwear](https://www.dreamwear.com/)** | **[Freelance Assistant Graphic Designer](https://jobright.ai/jobs/info/6b0b25112baa9fb07ea4ad4e?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New York, NY, United States | On Site | Dec 25 |
-| **[HDR](http://www.hdrinc.com)** | **[Architectural Design Coordinator](https://jobright.ai/jobs/info/6a853434d34f700f87fbc484?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Seattle, WA, United States | On Site | Dec 25 |
+| **[HDR](http://www.hdrinc.com)** | **[Architectural Design Coordinator](https://jobright.ai/jobs/info/6a84c7022f4f0014cae22e39?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Seattle, WA, United States | On Site | Dec 25 |
 | **[Perkins&Will](http://perkinswill.com)** | **[Interior Designer I](https://jobright.ai/jobs/info/6b1231e8085aa0770a932e9e?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Diego, CA, United States | On Site | Dec 25 |
 | **[Madewell](https://www.madewell.com)** | **[Assistant Designer, Footwear](https://jobright.ai/jobs/info/6ad8db3667bec1d0d9c80001?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New York, NY, United States | Hybrid | Dec 25 |
 | **[Suitsupply](https://suitsupply.com)** | **[Style Advisor](https://jobright.ai/jobs/info/69f55a9381706a5bd216604b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Diego, CA | On Site | Dec 24 |
@@ -160,60 +165,59 @@ For a complete list, click the following sortable link below:
 | **[Floor & Decor](https://www.flooranddecor.com/)** | **[Designer](https://jobright.ai/jobs/info/6b2c57b1c59bb841665fd5d2?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 101 I-85, GA, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6b1af9298bc4b81ca059e172?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Gastonia, NC, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6b1a0d78a6d9897b41ee9980?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Clearwater, FL, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fdd9b837f8b2e98ff89e?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Humble, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6afcc86594232f5ac42d1c71?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Murfreesboro, TN, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ad7e447950ef68d518450a4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Greenville, SC, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0ff23b837f8b2e98ff8d7?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 160 Mall of Georgia - GA | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab2f7591e4847ddae9177fe?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Tempe, AZ, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3bef6bd9d2d17c1d0df?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Murfreesboro, TN, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ac3c9034ac55253f5d6efe7?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Savannah, GA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab4453aef911c35dffa4526?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Augusta, GA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fddb07542578693887ab?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Irving Park, IL, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3d08e1bf0f764afa0ca?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bethel Park, PA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6adfc6055dc7953215a42c0f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Woodinville, WA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb47276707040fb085d4b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 107 Almeda - TX | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0ff0ad41d3125418104e4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Houston, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aaab91f4be87a72913a0e16?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Schererville, IN, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aadad313d96632d741af4c0?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Arlington, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6b04b52858147eafa2995514?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Lowell, AR, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab2f89e30340229a3230cd6?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Jacksonville, FL, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fdf2b837f8b2e98ff8c0?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Maple Grove, MN, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6a1163a312f8b43cf398a367?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Ocean Township, NJ, US | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab2f7ca30340229a3230c3b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Conyers, GA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6b2c57507906d2159fe4aa01?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Tualatin, OR, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6adbd1629e3e874dbfba247f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Spring Township, Pennsylvania, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab5b1ec634ec6aa7c0d0f46?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | West Covina, CA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3a70a5bd0a9bfaad312?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Covington, LA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab1862a32552369083e2a40?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Cumming, GA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6b2c577a3e6a59afa76cd79b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Plano, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3bbf6bd9d2d17c1d0d7?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Cincinnati, OH, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6b21cc2a7f1a1669054d3655?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Utica, MI, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fdf05fb67bbec4bc134c?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Kansas City, MO, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fddea01841b5b76889ad?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Sugar Land, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6abc164b92b2612ef0f8cc15?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Hendersonville, TN, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab1a1ae32552369083e3725?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 113 West Oaks - TX | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6af21e9c905985ccaa4094ad?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Dallas, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6b108e7147161f4e18f5d178?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Diego, CA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3c9f6bd9d2d17c1d0f1?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Katy, TX, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab2f7ca30340229a3230c3b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Conyers, GA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab5b1f2b3db59402d0feb6d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Mansfield, TX, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6ab5b1ffd85922de20ce320e?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Los Angeles, CA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3a70a5bd0a9bfaad312?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Covington, LA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb40076707040fb085d32?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Langhorne, PA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab1862a32552369083e2a40?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Cumming, GA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0ff0ad41d3125418104e4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Houston, TX, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3bbf6bd9d2d17c1d0d7?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Cincinnati, OH, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3ab0a5bd0a9bfaad320?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Apple Valley, MN, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb47276707040fb085d4b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 107 Almeda - TX | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fdf2b837f8b2e98ff8c0?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Maple Grove, MN, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab2f89e30340229a3230cd6?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Jacksonville, FL, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6af63255a4a5218a07e84361?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | The Colony, TX, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6abc164b92b2612ef0f8cc15?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Hendersonville, TN, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3d08e1bf0f764afa0ca?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bethel Park, PA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6b2c577a3e6a59afa76cd79b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Plano, TX, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6b063abcdbad4c4bd2505390?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Alexandria, VA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6a1163a312f8b43cf398a367?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Ocean Township, NJ, US | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ad68e80e4b94611ab84026c?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Pleasant Hill, CA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fddea01841b5b76889ad?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Sugar Land, TX, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fddb07542578693887ab?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Irving Park, IL, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aadad313d96632d741af4c0?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Arlington, TX, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3d1c85610f4a4845340?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Ohio, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3bef6bd9d2d17c1d0df?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Murfreesboro, TN, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fde8b837f8b2e98ff8b4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 167 Cypress, TX, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6adbd1629e3e874dbfba247f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Spring Township, Pennsylvania, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3ab0a5bd0a9bfaad322?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Texas, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab595d0634ec6aa7c0d040b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Milpitas, CA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab4453aef911c35dffa4526?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Augusta, GA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ad7e447950ef68d518450a4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Greenville, SC, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6afcc86594232f5ac42d1c71?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Murfreesboro, TN, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0ff23b837f8b2e98ff8d7?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 160 Mall of Georgia - GA | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6abadd98be5f1e9325117d98?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Fern Park, FL, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ada83b2950ef68d518587cc?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bohemia, NY, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6adbd138389e06bb41ad4605?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Brookfield, WI, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6abadcf41acb8fc6f09c2004?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Homewood, AL, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6abadd98be5f1e9325117d98?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Fern Park, FL, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6b2c57507906d2159fe4aa01?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Tualatin, OR, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6a1079e683d714428982671c?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Moorestown, New Jersey, United States of America | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fde8b837f8b2e98ff8b4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 167 Cypress, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3ab0a5bd0a9bfaad322?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Texas, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab5b1f2b3db59402d0feb6d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Mansfield, TX, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6b04b24a7bec27df08f93879?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Oak Ridge North, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab595d0634ec6aa7c0d040b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Milpitas, CA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6af63255a4a5218a07e84361?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | The Colony, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb40076707040fb085d32?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Langhorne, PA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3ab0a5bd0a9bfaad320?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Apple Valley, MN, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6b175c9c37079c74d5586a61?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Lancaster, CA, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ad68e80e4b94611ab84026c?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Pleasant Hill, CA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6af21e9c905985ccaa4094ad?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Dallas, TX, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab0fdd9b837f8b2e98ff89e?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Humble, TX, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab2f7591e4847ddae9177fe?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Tempe, AZ, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6adfc6055dc7953215a42c0f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Woodinville, WA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab1a1ae32552369083e3725?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | 113 West Oaks - TX | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ac3c9034ac55253f5d6efe7?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Savannah, GA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6b04b52858147eafa2995514?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Lowell, AR, United States | On Site | Dec 23 |
 | ↳ | **[Designer](https://jobright.ai/jobs/info/6b2aeafc0ca95bbbff87e946?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Dearborn, MI, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3c9f6bd9d2d17c1d0f1?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Katy, TX, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6aabb3d1c85610f4a4845340?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Ohio, United States | On Site | Dec 23 |
-| ↳ | **[Designer](https://jobright.ai/jobs/info/6ada83b2950ef68d518587cc?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bohemia, NY, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6aaab91f4be87a72913a0e16?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Schererville, IN, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6b108e7147161f4e18f5d178?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Diego, CA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6b175c9c37079c74d5586a61?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Lancaster, CA, United States | On Site | Dec 23 |
+| ↳ | **[Designer](https://jobright.ai/jobs/info/6ab5b1ec634ec6aa7c0d0f46?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | West Covina, CA, United States | On Site | Dec 23 |
 | **[Signarama Austin](http://www.signarama-austinsouth.com)** | **[Sign Design and Production Specialist](https://jobright.ai/jobs/info/6b2c14de3e6a59afa76cb58c?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Coatesville, PA, United States | On Site | Dec 23 |
 | ↳ | **[Sign Design and Production Specialist](https://jobright.ai/jobs/info/6a5adedec8e3a473cb8ad735?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Champaign, IL, United States | On Site | Dec 23 |
 | **[IXL Learning](http://www.ixl.com/company)** | **[Associate Digital Designer](https://jobright.ai/jobs/info/6ace82b1bb78de94580d6a4a?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Mateo, CA, United States | On Site | Dec 23 |
@@ -221,43 +225,43 @@ For a complete list, click the following sortable link below:
 | **[Wold Architects and Engineers](https://www.woldae.com)** | **[Architectural Designer](https://jobright.ai/jobs/info/6ae49e59eab1f9673097b2ef?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Palatine, IL, United States | On Site | Dec 23 |
 | **[A to Z Media](https://www.atozmedia.com/)** | **[Graphic Design Assistant](https://jobright.ai/jobs/info/6b2c1bf7b9c5ea21ace0b2d2?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
 | **[TubeScience](https://tubescience.com/#home)** | **[Visual Strategist](https://jobright.ai/jobs/info/6b2bcde3a09435ffa576e265?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Los Angeles, CA, United States | Hybrid | Dec 23 |
-| **[The Home Depot](https://www.homedepot.com)** | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef867d40b5de2d2b31172b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bel Air, MD, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef8691676e3f91d326cd03?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Howell, NJ, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86a18022f8ddd319edc0?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Forked River, NJ, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86529f8e479a8bcfdacd?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bowie, MD, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86ae7bf8e8b9eaf7ff28?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Deptford, NJ, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86840fe787d00ed1b9c5?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Clifton Park, New York, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef868740b5de2d2b311733?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Salem, MA, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86530fe787d00ed1b98d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Laurel, MD, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef865f676e3f91d326ccc2?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Jacksonville, IL, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86a2676e3f91d326cd19?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Utica, NY, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef869940b5de2d2b31174f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Paterson, NJ, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86978022f8ddd319edb1?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Jersey City, NJ, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef869b8022f8ddd319edb6?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Hackensack, NJ, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86a49f8e479a8bcfdb47?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bemidji, MN, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aeddc0f5c81f621d310eeb7?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Brewster, NY, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef87299f8e479a8bcfdbec?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Wallkill, NY, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef8732676e3f91d326cde4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Otay Mesa, California, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86977bf8e8b9eaf7ff0a?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Colonia, NJ, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6a3fe00c3bfa967791ebf833?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | PARAMOUNT CA | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef860b676e3f91d326cc6a?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Huntington Park, CA, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aeddc095c81f621d310eeb0?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
+| **[The Home Depot](https://www.homedepot.com)** | **[Kitchen Designer](https://jobright.ai/jobs/info/6aee2eb1c7498922fe0c986f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Spokane, WA, United States | On Site | Dec 23 |
 | ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef865e0fe787d00ed1b995?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Columbia, MD, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef874c9f8e479a8bcfdc17?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Lihue, HI, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef87437bf8e8b9eaf7fff6?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Thompson, New York, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef87377bf8e8b9eaf7ffe4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | West Covina, CA, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86819f8e479a8bcfdb0d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New Rochelle, NY, United States | On Site | Dec 23 |
 | ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6a3fe0211afc66714d3c93bc?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | COMPTON CA | On Site | Dec 23 |
 | ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6a5a59dc856af468ab0080bd?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Spokane, WA, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef872c8022f8ddd319ee80?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Atascadero, CA, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6a5994f73ac7627fe9ffff2c?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | South Setauket, NY, United States | On Site | Dec 23 |
-| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aee2eb1c7498922fe0c986f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Spokane, WA, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef869b8022f8ddd319edb6?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Hackensack, NJ, United States | On Site | Dec 23 |
 | ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef872a0fe787d00ed1baad?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Temecula, CA, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aeddc0f5c81f621d310eeb7?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Brewster, NY, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef865f676e3f91d326ccc2?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Jacksonville, IL, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef87377bf8e8b9eaf7ffe4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | West Covina, CA, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86a2676e3f91d326cd19?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Utica, NY, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef869940b5de2d2b31174f?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Paterson, NJ, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6a5994f73ac7627fe9ffff2c?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | South Setauket, NY, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aeddc095c81f621d310eeb0?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New York, NY, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef874c9f8e479a8bcfdc17?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Lihue, HI, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef87299f8e479a8bcfdbec?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Wallkill, NY, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86840fe787d00ed1b9c5?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Clifton Park, New York, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86529f8e479a8bcfdacd?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bowie, MD, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86a18022f8ddd319edc0?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Forked River, NJ, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef867d40b5de2d2b31172b?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bel Air, MD, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef87437bf8e8b9eaf7fff6?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Thompson, New York, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef8691676e3f91d326cd03?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Howell, NJ, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef868740b5de2d2b311733?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Salem, MA, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86530fe787d00ed1b98d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Laurel, MD, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef8732676e3f91d326cde4?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Otay Mesa, California, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6a3fe00c3bfa967791ebf833?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | PARAMOUNT CA | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86a49f8e479a8bcfdb47?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Bemidji, MN, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef860b676e3f91d326cc6a?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Huntington Park, CA, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86978022f8ddd319edb1?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Jersey City, NJ, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86ae7bf8e8b9eaf7ff28?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Deptford, NJ, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef872c8022f8ddd319ee80?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Atascadero, CA, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86819f8e479a8bcfdb0d?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | New Rochelle, NY, United States | On Site | Dec 23 |
+| ↳ | **[Kitchen Designer](https://jobright.ai/jobs/info/6aef86977bf8e8b9eaf7ff0a?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Colonia, NJ, United States | On Site | Dec 23 |
 | **[Cushing Terrell](https://cushingterrell.com/)** | **[Design Professional](https://jobright.ai/jobs/info/6b2c0b227906d2159fe48235?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Great Falls, MT, United States | On Site | Dec 23 |
 | **[Vince](http://vince.com)** | **[Jr. Graphic Designer](https://jobright.ai/jobs/info/6b12724516fb26a9adf3130a?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Los Angeles, CA, United States | On Site | Dec 23 |
 | **[Tetra Tech](http://www.tetratech.com)** | **[DIGITAL VISUALIZATION ASSISTANT](https://jobright.ai/jobs/info/6b2bf3f53e6a59afa76ca350?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Ithaca, NY, United States | Hybrid | Dec 23 |
-| **[TikTok](https://www.tiktok.com)** | **[Effect Designer Graduate (TikTok-Design) - 2027 Start](https://jobright.ai/jobs/info/6a9c2765a7ba386c5d66e0d2?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
-| ↳ | **[Product Designer Graduate (TikTok-Design) - 2027 Start](https://jobright.ai/jobs/info/6a9a10f81388387060592531?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
+| **[TikTok](https://www.tiktok.com)** | **[Product Designer Graduate (TikTok-Design) - 2027 Start](https://jobright.ai/jobs/info/6a9a10f81388387060592531?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
+| ↳ | **[Effect Designer Graduate (TikTok-Design) - 2027 Start](https://jobright.ai/jobs/info/6a9c2765a7ba386c5d66e0d2?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | San Jose, CA, United States | On Site | Dec 23 |
 | **[Bending Spoons](https://bendingspoons.com)** | **[Brand and visual designer, London](https://jobright.ai/jobs/info/6b2c2ef5b9c5ea21ace0bdd6?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | London, England, United Kingdom | Hybrid | Dec 23 |
 | **[The Manchester Metropolitan University](http://www.business.mmu.ac.uk)** | **[Built Heritage Research Group Assistant](https://jobright.ai/jobs/info/6b2bf22c3e6a59afa76ca295?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Manchester, England, United Kingdom | On Site | Dec 23 |
 | **[Peraton](https://www.peraton.com/)** | **[Graphics Developer/Designer](https://jobright.ai/jobs/info/6b0f25333537ca63765f4429?utm_campaign=Creatives%20and%20Design&utm_source=1103)** | Washington, DC, United States | On Site | Dec 23 |
